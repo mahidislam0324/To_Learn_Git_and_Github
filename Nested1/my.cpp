@@ -6,7 +6,7 @@ int main(){
     string s;
     s = "Md. Mahidul Islam.";
 
-    for(int i = 1; i <= 10; i++){
+    for(int i = 1; i <= 7; i++){
         cout << i << " --> " << s << endl;
     }
 
