@@ -1,0 +1,2 @@
+This file's name is demo2.txt.
+Learning Git and Github folder ( Mother Folder ) holds this file.
