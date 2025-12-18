@@ -35,6 +35,16 @@ class Figure{
         }
     }
 
+    void display(){
+        for(int i = 0; i < row; ++i){
+            cout << "|";
+            for(int j = 0; j < col; j++){
+                cout << setw(4) << matrix[i][j]; 
+            }
+            cout << "  |" << endl;
+        }
+    }
+
     Figure(Figure& F){
         this->row = F.row;
         this->col = F.col;
@@ -85,6 +95,8 @@ int main(){
     Figure r3d(4, 3, { 0, 9, 3, 0, 2, -2, -1, -7, 8, 5, 6, 4 });
     cout << r3d.getSum() << endl;
     cout << r3d.getSum(4, 2) << endl;
+
+    r3d.display();
 
     return 0;
 }
